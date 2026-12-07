@@ -7,5 +7,5 @@ else if (hour<17){
 }
 
 else{
-  document.getElementById("greeting".innerText="Good Evening,I am Shahina";)
+  document.getElementById("greetings".innerText="Good Evening,I am Shahina";)
 }
