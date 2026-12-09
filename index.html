@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Shahina.Pathan</title>
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body>
-
   <header id="top">
     <b>Patha.Shahina</b>
     <nav>
@@ -17,86 +17,108 @@
       <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
     </nav>
-    <button>Dark</button>
+    <button id="themeBtn">Dark</button>
   </header>
-
-  <section>
+  <main>
+  <section id="home">
     <div>
       <h1 id="greeting">Good morning, I am Shahina</h1>
       <p>Computer Science student passionate about web development.</p>
       <a href="#projects">View projects</a>
       <a href="#contact" class="btn-light">Contact me</a>
     </div>
-    <img src="" alt="Photo">
+    <img src="images/Shahinsprofile.jpeg" alt="Photo" width="200">
   </section>
 
   <section id="about">
     <h2>About me</h2>
     <p>I am pursuing B.Tech CSE at RGUKT Nuzvid and enjoy building websites.</p>
+    <h3>My Hobbies</h3>
     <ul>
       <li>Coding</li>
       <li>Music</li>
+      <li>Learning new things</li>
     </ul>
+    <h3>My Location</h3>
+    <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=80.50%2C16.15%2C80.70%2C16.25&layer=mapnik" width="100%" height="300" style="border:1px solid black;" title="Map showing Vijayawada">
+    </iframe>
   </section>
 
   <section id="education">
     <h2>Education</h2>
     <table>
-      <tr>
-        <th>Course</th>
-        <th>Institute</th>
-        <th>Year</th>
-      </tr>
-      <tr>
-        <td>B.Tech CSE</td>
-        <td>RGUKT Nuzvid</td>
-        <td>2025 - 2029</td>
-      </tr>
-      <tr>
-        <td>PUC</td>
-        <td>RGUKT NUZVID</td>
-        <td>2023 - 2025</td>
-      </tr>
-      <tr>
-        <td>SSC</td>
-        <td>ZPHS</td>
-        <td>2023</td>
-      </tr>
+      <caption>My Educational Details</caption>
+      <thead>
+        <tr>
+          <th>Course</th>
+          <th>Institute</th>
+          <th>Year</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>B.Tech CSE</td>
+          <td>RGUKT Nuzvid</td>
+          <td>2025 - 2029</td>
+        </tr>
+        <tr>
+          <td>PUC</td>
+          <td>RGUKT NUZVID</td>
+          <td>2023 - 2025</td>
+        </tr>
+        <tr>
+          <td>SSC</td>
+          <td>ZPHS</td>
+          <td>2023</td>
+        </tr>
+      </tbody>
     </table>
   </section>
 
   <!-- Skills Section -->
   <section id="skills">
     <h2>Skills</h2>
-    <p>HTML</p>
+    <ul>
+      <li>HTML</li>
+      <li>Python</li>
+      <li>CSS</li>
+      <li>javascript</li>
+    </ul>
   </section>
 
   <!-- Projects Section -->
   <section id="projects">
-    <h2>Projects</h2>
+    <h2>My Projects</h2>
+    <div class="project-container">
+      <article class="card">
+          <h3>Personal Portfolio website</h3>
+          <p>Iam developing my personal portfolio using HTML,CSS and 
+            javascript to showcase my education,skills and Learning Journey
+          </p>
+          <a href="#home">View my Portfolio</a>
+      </article>
+    </div>
   </section>
 
   <section id="contact">
     <h2>Contact</h2>
-    <div>
-      <form id="contact-form">
+      <form id="contact-form" action="#" method="post">
         <label for="name">Name</label>
-        <input type="text" id="name" placeholder="Name">
+        <input type="text" id="name"required name="name">
         <label for="email">Email</label> 
-        <input type="email" id="email" placeholder="Email">
-         <label for="msg">Message</label> 
-        <textarea id="message""></textarea>
+        <input type="email" id="email" required>
+        <label for="message">Message</label> 
+        <textarea id="message" required></textarea>
         <button type="submit">Send</button>
         <p id="msg"></p>
       </form>
-    </div>
+      <a href="https://mail.google.com/mail/?view=cm&to=n230963@rguktn.ac.in">Send Email</a>
+      <p><a href="https://github.com/PathanShahina" target="_blank" rel="noopener">GitHub</a></p>
   </section>
-
+</main>
   <footer>
-    <p> © 2026 Shahina</p>
+    <p> © 2026 Shahina.</p>
     <a href="#top">Back to top</a>
   </footer>
-
-  <script src="js/script.js"></script>
 </body>
 </html>
